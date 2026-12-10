@@ -26,8 +26,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkdegames-26.08.3.tar.xz",
-                    "sha256": "a543fe657621366b4cd9da7cba56a1844f66f8c9cc9fb616f08f0c5513f33d1a",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkdegames-26.12.0.tar.xz",
+                    "sha256": "2fefe7ff28c42e7fe0a68053c3a997d659e89c668e086e928a0cec6db8f707a6",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -43,8 +43,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/ksnakeduel-26.08.3.tar.xz",
-                    "sha256": "fb81248a0b08d0b160424296854b243eeaabfaaa64945c36c7b47e58702cfc22",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/ksnakeduel-26.12.0.tar.xz",
+                    "sha256": "7f327226686d89240ae3c018fca050bdb97428f0d26ba6866a2c05d34dae7848",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
